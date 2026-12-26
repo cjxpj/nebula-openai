@@ -3,6 +3,8 @@
 [JSON]对话消息
 role=?
 content=?
+reasoning_content=?
+tool_calls=?
 
 // 对话请求：messages 必填，max_tokens 可选。
 [JSON]对话请求
