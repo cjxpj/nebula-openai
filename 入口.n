@@ -1,32 +1,32 @@
 
 // 对话消息：角色与内容。
 [JSON]对话消息
-role=?
-content=?
-reasoning_content=?
-tool_calls=?
+role?
+content?
+reasoning_content?
+tool_calls?
 
 // 对话请求：messages 必填，max_tokens 可选。
 [JSON]对话请求
-messages=?
-max_tokens=?
+messages?
+max_tokens?
 
 // 对话结果：status / content / reasoning / model / finish_reason，按需补用量、消息与工具调用。
 [JSON]对话结果
 status:ok
-content=?
-reasoning=?
-model=?
-finish_reason=?
-usage=?
-message=?
-tool_calls=?
-done=?
+content?
+reasoning?
+model?
+finish_reason?
+usage?
+message?
+tool_calls?
+done?
 
 // 失败返回：统一 {status:error, error} 结构。
 [JSON]错误
 status:error
-error=?
+error?
 
 // 连接：按连接对象创建 OpenAI 客户端。
 [公开函数]连接 配置=映射
