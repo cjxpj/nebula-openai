@@ -2,8 +2,13 @@ $引入 @/main$
 
 [测试]接口地址规整
 果:$规范基址 http://example.com/v1//$
-$断言 相等 %果% http://example.com/v1/$
+如果:%果%!=http://example.com/v1/
+    $报错 期望「http://example.com/v1/」，实际「%果%」$
+如果尾
 果2:$接口根 http://example.com/v1/chat/completions$
-$断言 相等 %果2% http://example.com/v1$
+如果:%果2%!=http://example.com/v1
+    $报错 期望「http://example.com/v1」，实际「%果2%」$
+如果尾
 果3:$聊天地址 http://example.com/v1$
-$断言 相等 %果3% http://example.com/v1/chat/completions$
+如果:%果3%!=http://example.com/v1/chat/completions
+    $报错 期望「http://example.com/v1/chat/completions」，实际「%果3%」$
